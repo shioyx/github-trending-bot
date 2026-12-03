@@ -1,177 +1,187 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "weekly": [
     {
       "rank": 1,
       "name": "mvanhorn/last30days-skill",
-      "stars": "4,939 stars this week"
+      "stars": "4,684 stars this week"
     },
     {
       "rank": 2,
-      "name": "kajisho5/ffmpeg-skill",
-      "stars": "2,804 stars this week"
+      "name": "n8n-io/nod",
+      "stars": "2,709 stars this week"
     },
     {
       "rank": 3,
-      "name": "google-labs-code/stitch-skills",
-      "stars": "2,622 stars this week"
+      "name": "kajisho5/ffmpeg-skill",
+      "stars": "2,675 stars this week"
     },
     {
       "rank": 4,
-      "name": "n8n-io/nod",
-      "stars": "2,504 stars this week"
+      "name": "google-labs-code/stitch-skills",
+      "stars": "2,668 stars this week"
     },
     {
       "rank": 5,
       "name": "obsidianmd/obsidian-skills",
-      "stars": "1,935 stars this week"
+      "stars": "2,082 stars this week"
     },
     {
       "rank": 6,
       "name": "alibaba/open-code-review",
-      "stars": "1,761 stars this week"
+      "stars": "1,678 stars this week"
     },
     {
       "rank": 7,
       "name": "meta/astryx",
-      "stars": "1,529 stars this week"
+      "stars": "1,429 stars this week"
     },
     {
       "rank": 8,
       "name": "GoogleChrome/modern-web-guidance-src",
-      "stars": "1,487 stars this week"
+      "stars": "1,420 stars this week"
     },
     {
       "rank": 9,
       "name": "backnotprop/plannotator",
-      "stars": "1,222 stars this week"
+      "stars": "1,177 stars this week"
     },
     {
       "rank": 10,
       "name": "tradermonty/claude-trading-skills",
-      "stars": "1,116 stars this week"
+      "stars": "1,076 stars this week"
     },
     {
       "rank": 11,
       "name": "we-promise/sure",
-      "stars": "1,015 stars this week"
+      "stars": "945 stars this week"
     },
     {
       "rank": 12,
       "name": "ChromeDevTools/chrome-devtools-mcp",
-      "stars": "969 stars this week"
+      "stars": "922 stars this week"
     },
     {
       "rank": 13,
       "name": "ag-ui-protocol/ag-ui",
-      "stars": "883 stars this week"
+      "stars": "808 stars this week"
     },
     {
       "rank": 14,
       "name": "dream-num/univer",
-      "stars": "826 stars this week"
+      "stars": "731 stars this week"
     },
     {
       "rank": 15,
+      "name": "jiwoochris/artex-global",
+      "stars": "658 stars this week"
+    },
+    {
+      "rank": 16,
       "name": "pookjw/HermesEnabler",
-      "stars": "253 stars this week"
+      "stars": "251 stars this week"
     }
   ],
   "monthly": [
     {
       "rank": 1,
       "name": "pingdotgg/t3code",
-      "stars": "49,700 stars this month"
+      "stars": "47,623 stars this month"
     },
     {
       "rank": 2,
       "name": "Ebony-Vinyl/dsh-our-free-model",
-      "stars": "39,629 stars this month"
+      "stars": "38,831 stars this month"
     },
     {
       "rank": 3,
       "name": "elementalsouls/Claude-BugHunter",
-      "stars": "25,825 stars this month"
+      "stars": "27,436 stars this month"
     },
     {
       "rank": 4,
-      "name": "cloudflare/security-audit-skill",
-      "stars": "25,473 stars this month"
+      "name": "sherlock-project/sherlock",
+      "stars": "25,298 stars this month"
     },
     {
       "rank": 5,
-      "name": "sherlock-project/sherlock",
-      "stars": "24,973 stars this month"
+      "name": "cloudflare/security-audit-skill",
+      "stars": "24,957 stars this month"
     },
     {
       "rank": 6,
       "name": "pbakaus/impeccable",
-      "stars": "21,714 stars this month"
+      "stars": "21,211 stars this month"
     },
     {
       "rank": 7,
       "name": "Nutlope/hallmark",
-      "stars": "20,003 stars this month"
+      "stars": "19,575 stars this month"
     },
     {
       "rank": 8,
       "name": "milind-soni/OpenMausBot",
-      "stars": "19,783 stars this month"
+      "stars": "19,211 stars this month"
     },
     {
       "rank": 9,
       "name": "anthropics/skills",
-      "stars": "17,593 stars this month"
+      "stars": "17,562 stars this month"
     },
     {
       "rank": 10,
       "name": "heygen-com/hyperframes",
-      "stars": "17,361 stars this month"
+      "stars": "17,451 stars this month"
     },
     {
       "rank": 11,
       "name": "yetone/magpie",
-      "stars": "17,257 stars this month"
+      "stars": "17,005 stars this month"
     },
     {
       "rank": 12,
       "name": "thedotmack/claude-mem",
-      "stars": "13,258 stars this month"
+      "stars": "11,718 stars this month"
     },
     {
       "rank": 13,
       "name": "HKUDS/DeepTutor",
-      "stars": "11,735 stars this month"
+      "stars": "11,282 stars this month"
     },
     {
       "rank": 14,
       "name": "vercel-labs/agent-browser",
-      "stars": "10,009 stars this month"
+      "stars": "10,066 stars this month"
     },
     {
       "rank": 15,
       "name": "kajisho5/ffmpeg-skill",
-      "stars": "9,066 stars this month"
+      "stars": "9,296 stars this month"
     },
     {
       "rank": 16,
       "name": "AgriciDaniel/claude-seo",
-      "stars": "8,692 stars this month"
+      "stars": "8,474 stars this month"
     },
     {
       "rank": 17,
-      "name": "Jakeschincariol/instagram-agent-skill",
-      "stars": "6,655 stars this month"
+      "name": "google-labs-code/stitch-skills",
+      "stars": "6,906 stars this month"
     },
     {
       "rank": 18,
-      "name": "google-labs-code/stitch-skills",
-      "stars": "6,505 stars this month"
+      "name": "Jakeschincariol/instagram-agent-skill",
+      "stars": "6,818 stars this month"
     },
     {
       "rank": 19,
       "name": "backnotprop/plannotator",
-      "stars": "6,273 stars this month"
+      "stars": "6,417 stars this month"
+    },
+    {
+      "rank": 20,
+      "name": "Jakeschincariol/replica-skill",
+      "stars": "4,085 stars this month"
     }
   ]
 }
