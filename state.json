@@ -1,167 +1,167 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "weekly": [
     {
       "rank": 1,
       "name": "stablyai/orca",
-      "stars": "15,894 stars this week"
+      "stars": "17,137 stars this week"
     },
     {
       "rank": 2,
-      "name": "elementalsouls/Claude-BugHunter",
-      "stars": "6,959 stars this week"
+      "name": "VoltAgent/awesome-design-md",
+      "stars": "7,273 stars this week"
     },
     {
       "rank": 3,
-      "name": "VoltAgent/awesome-design-md",
-      "stars": "6,680 stars this week"
+      "name": "cathrynlavery/diagram-design",
+      "stars": "3,943 stars this week"
     },
     {
       "rank": 4,
-      "name": "obra/superpowers",
-      "stars": "5,405 stars this week"
+      "name": "mvanhorn/last30days-skill",
+      "stars": "3,692 stars this week"
     },
     {
       "rank": 5,
-      "name": "thesysdev/openui",
-      "stars": "4,419 stars this week"
+      "name": "zhouxiaoka/autoclip",
+      "stars": "3,360 stars this week"
     },
     {
       "rank": 6,
-      "name": "cathrynlavery/diagram-design",
-      "stars": "4,403 stars this week"
+      "name": "magnitudedev/magnitude",
+      "stars": "3,172 stars this week"
     },
     {
       "rank": 7,
-      "name": "mvanhorn/last30days-skill",
-      "stars": "3,959 stars this week"
+      "name": "kunkundi/crossdesk",
+      "stars": "2,514 stars this week"
     },
     {
       "rank": 8,
-      "name": "zhouxiaoka/autoclip",
-      "stars": "3,834 stars this week"
+      "name": "Infisical/infisical",
+      "stars": "2,408 stars this week"
     },
     {
       "rank": 9,
-      "name": "kunkundi/crossdesk",
-      "stars": "2,738 stars this week"
+      "name": "andrewyng/openworker",
+      "stars": "2,300 stars this week"
     },
     {
       "rank": 10,
-      "name": "google-labs-code/stitch-skills",
-      "stars": "2,534 stars this week"
+      "name": "p-e-w/heretic",
+      "stars": "1,942 stars this week"
     },
     {
       "rank": 11,
-      "name": "p-e-w/heretic",
-      "stars": "2,245 stars this week"
+      "name": "jesdga95/basalt",
+      "stars": "1,879 stars this week"
     },
     {
       "rank": 12,
       "name": "cursor/plugins",
-      "stars": "1,750 stars this week"
+      "stars": "1,782 stars this week"
     },
     {
       "rank": 13,
-      "name": "jesdga95/basalt",
-      "stars": "1,296 stars this week"
+      "name": "bitcoin/bitcoin",
+      "stars": "1,486 stars this week"
     },
     {
       "rank": 14,
+      "name": "jundot/omlx",
+      "stars": "1,007 stars this week"
+    },
+    {
+      "rank": 15,
       "name": "anthropics/formal-math",
-      "stars": "1,039 stars this week"
+      "stars": "804 stars this week"
     }
   ],
   "monthly": [
     {
       "rank": 1,
       "name": "pingdotgg/t3code",
-      "stars": "42,034 stars this month"
+      "stars": "41,921 stars this month"
     },
     {
       "rank": 2,
       "name": "elementalsouls/Claude-BugHunter",
-      "stars": "31,033 stars this month"
+      "stars": "31,462 stars this month"
     },
     {
       "rank": 3,
       "name": "obra/superpowers",
-      "stars": "24,541 stars this month"
+      "stars": "24,572 stars this month"
     },
     {
       "rank": 4,
-      "name": "Nutlope/hallmark",
-      "stars": "18,533 stars this month"
+      "name": "meta/astryx",
+      "stars": "20,739 stars this month"
     },
     {
       "rank": 5,
       "name": "anthropics/skills",
-      "stars": "17,676 stars this month"
+      "stars": "17,301 stars this month"
     },
     {
       "rank": 6,
-      "name": "milind-soni/OpenMausBot",
-      "stars": "15,264 stars this month"
+      "name": "mvanhorn/last30days-skill",
+      "stars": "15,596 stars this month"
     },
     {
       "rank": 7,
-      "name": "mvanhorn/last30days-skill",
-      "stars": "15,187 stars this month"
+      "name": "HKUDS/CLI-Anything",
+      "stars": "13,760 stars this month"
     },
     {
       "rank": 8,
-      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": "14,411 stars this month"
+      "name": "jingyaogong/minimind",
+      "stars": "11,339 stars this month"
     },
     {
       "rank": 9,
-      "name": "HKUDS/CLI-Anything",
-      "stars": "13,558 stars this month"
+      "name": "kajisho5/ffmpeg-skill",
+      "stars": "10,400 stars this month"
     },
     {
       "rank": 10,
-      "name": "jingyaogong/minimind",
-      "stars": "11,195 stars this month"
+      "name": "ZhuLinsen/daily_stock_analysis",
+      "stars": "9,209 stars this month"
     },
     {
       "rank": 11,
-      "name": "kajisho5/ffmpeg-skill",
-      "stars": "10,248 stars this month"
+      "name": "google-labs-code/stitch-skills",
+      "stars": "8,707 stars this month"
     },
     {
       "rank": 12,
-      "name": "ZhuLinsen/daily_stock_analysis",
-      "stars": "9,253 stars this month"
+      "name": "backnotprop/plannotator",
+      "stars": "7,132 stars this month"
     },
     {
       "rank": 13,
-      "name": "google-labs-code/stitch-skills",
-      "stars": "8,521 stars this month"
+      "name": "tradermonty/claude-trading-skills",
+      "stars": "6,588 stars this month"
     },
     {
       "rank": 14,
-      "name": "backnotprop/plannotator",
-      "stars": "7,015 stars this month"
+      "name": "p-e-w/heretic",
+      "stars": "6,583 stars this month"
     },
     {
       "rank": 15,
-      "name": "p-e-w/heretic",
-      "stars": "6,560 stars this month"
+      "name": "obsidianmd/obsidian-skills",
+      "stars": "6,464 stars this month"
     },
     {
       "rank": 16,
-      "name": "tradermonty/claude-trading-skills",
-      "stars": "6,495 stars this month"
+      "name": "ggml-org/llama.cpp",
+      "stars": "5,822 stars this month"
     },
     {
       "rank": 17,
-      "name": "obsidianmd/obsidian-skills",
-      "stars": "6,218 stars this month"
-    },
-    {
-      "rank": 18,
       "name": "LadybirdBrowser/ladybird",
-      "stars": "4,251 stars this month"
+      "stars": "4,369 stars this month"
     }
   ]
 }
