@@ -1,182 +1,167 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "weekly": [
     {
       "rank": 1,
-      "name": "stablyai/orca",
-      "stars": "19,863 stars this week"
+      "name": "twobirdsfly/Hentai-Park",
+      "stars": "13,305 stars this week"
     },
     {
       "rank": 2,
-      "name": "twobirdsfly/Hentai-Park",
-      "stars": "12,710 stars this week"
+      "name": "BitterSecurity/Decepticon",
+      "stars": "8,324 stars this week"
     },
     {
       "rank": 3,
-      "name": "hindsightai/hindsight",
-      "stars": "7,890 stars this week"
+      "name": "DietrichGebert/ponytail",
+      "stars": "7,133 stars this week"
     },
     {
       "rank": 4,
-      "name": "BitterSecurity/Decepticon",
-      "stars": "7,756 stars this week"
+      "name": "mksglu/context-mode",
+      "stars": "6,461 stars this week"
     },
     {
       "rank": 5,
-      "name": "DietrichGebert/ponytail",
-      "stars": "7,014 stars this week"
+      "name": "hindsightai/hindsight",
+      "stars": "6,103 stars this week"
     },
     {
       "rank": 6,
       "name": "magnitudedev/magnitude",
-      "stars": "6,972 stars this week"
+      "stars": "5,835 stars this week"
     },
     {
       "rank": 7,
-      "name": "mksglu/context-mode",
-      "stars": "6,499 stars this week"
+      "name": "langbot-app/LangBot",
+      "stars": "4,378 stars this week"
     },
     {
       "rank": 8,
-      "name": "langbot-app/LangBot",
-      "stars": "5,035 stars this week"
+      "name": "NousResearch/hermes-agent",
+      "stars": "4,257 stars this week"
     },
     {
       "rank": 9,
-      "name": "NousResearch/hermes-agent",
-      "stars": "4,237 stars this week"
+      "name": "koala73/worldmonitor",
+      "stars": "3,418 stars this week"
     },
     {
       "rank": 10,
-      "name": "PurpleDoubleD/locally-uncensored",
-      "stars": "3,813 stars this week"
+      "name": "jesdga95/basalt",
+      "stars": "2,461 stars this week"
     },
     {
       "rank": 11,
-      "name": "koala73/worldmonitor",
-      "stars": "3,507 stars this week"
+      "name": "shanraisshan/claude-code-best-practice",
+      "stars": "2,256 stars this week"
     },
     {
       "rank": 12,
-      "name": "jesdga95/basalt",
-      "stars": "2,714 stars this week"
+      "name": "openai/plugins",
+      "stars": "2,209 stars this week"
     },
     {
       "rank": 13,
-      "name": "RinDig/icm-architect",
-      "stars": "2,534 stars this week"
+      "name": "KKKKhazix/khazix-skills",
+      "stars": "952 stars this week"
     },
     {
       "rank": 14,
-      "name": "KKKKhazix/khazix-skills",
-      "stars": "1,082 stars this week"
+      "name": "MiniMax-AI/minimax-code",
+      "stars": "940 stars this week"
     },
     {
       "rank": 15,
-      "name": "MiniMax-AI/minimax-code",
-      "stars": "1,071 stars this week"
-    },
-    {
-      "rank": 16,
-      "name": "openai/plugins",
-      "stars": "907 stars this week"
-    },
-    {
-      "rank": 17,
-      "name": "ArnasDon/wacrm",
-      "stars": "906 stars this week"
-    },
-    {
-      "rank": 18,
       "name": "forcedotcom/sf-skills",
-      "stars": "483 stars this week"
+      "stars": "506 stars this week"
     }
   ],
   "monthly": [
     {
       "rank": 1,
       "name": "stablyai/orca",
-      "stars": "62,548 stars this month"
+      "stars": "64,558 stars this month"
     },
     {
       "rank": 2,
       "name": "pingdotgg/t3code",
-      "stars": "41,063 stars this month"
+      "stars": "40,810 stars this month"
     },
     {
       "rank": 3,
       "name": "BaaRai/ARTEX",
-      "stars": "39,545 stars this month"
+      "stars": "39,703 stars this month"
     },
     {
       "rank": 4,
       "name": "elementalsouls/Claude-BugHunter",
-      "stars": "32,234 stars this month"
+      "stars": "31,430 stars this month"
     },
     {
       "rank": 5,
       "name": "obra/superpowers",
-      "stars": "24,808 stars this month"
+      "stars": "23,443 stars this month"
     },
     {
       "rank": 6,
       "name": "mvanhorn/last30days-skill",
-      "stars": "17,534 stars this month"
+      "stars": "17,109 stars this month"
     },
     {
       "rank": 7,
       "name": "HKUDS/CLI-Anything",
-      "stars": "15,566 stars this month"
+      "stars": "15,649 stars this month"
     },
     {
       "rank": 8,
       "name": "VoltAgent/awesome-design-md",
-      "stars": "14,076 stars this month"
+      "stars": "14,427 stars this month"
     },
     {
       "rank": 9,
       "name": "anthropics/skills",
-      "stars": "13,539 stars this month"
+      "stars": "13,113 stars this month"
     },
     {
       "rank": 10,
       "name": "jingyaogong/minimind",
-      "stars": "12,011 stars this month"
+      "stars": "11,949 stars this month"
     },
     {
       "rank": 11,
       "name": "kajisho5/ffmpeg-skill",
-      "stars": "11,066 stars this month"
+      "stars": "9,967 stars this month"
     },
     {
       "rank": 12,
       "name": "cursor/plugins",
-      "stars": "9,125 stars this month"
+      "stars": "9,261 stars this month"
     },
     {
       "rank": 13,
       "name": "google-labs-code/stitch-skills",
-      "stars": "8,828 stars this month"
+      "stars": "8,556 stars this month"
     },
     {
       "rank": 14,
-      "name": "p-e-w/heretic",
-      "stars": "6,845 stars this month"
+      "name": "mksglu/context-mode",
+      "stars": "8,015 stars this month"
     },
     {
       "rank": 15,
-      "name": "Tencent/LoopForge",
-      "stars": "5,349 stars this month"
+      "name": "p-e-w/heretic",
+      "stars": "6,440 stars this month"
     },
     {
       "rank": 16,
       "name": "LadybirdBrowser/ladybird",
-      "stars": "5,135 stars this month"
+      "stars": "5,219 stars this month"
     },
     {
       "rank": 17,
-      "name": "MengTo/Skills",
-      "stars": "2,955 stars this month"
+      "name": "openai/plugins",
+      "stars": "2,840 stars this month"
     }
   ]
 }
