@@ -1,197 +1,202 @@
 {
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "weekly": [
     {
       "rank": 1,
-      "name": "ccch1mneyyy/dsh-Go",
-      "stars": "13,294 stars this week"
+      "name": "BitterSecurity/Decepticon",
+      "stars": "9,949 stars this week"
     },
     {
       "rank": 2,
-      "name": "BitterSecurity/Decepticon",
-      "stars": "9,499 stars this week"
+      "name": "0x0funky/agent-sprite-forge",
+      "stars": "9,273 stars this week"
     },
     {
       "rank": 3,
-      "name": "0x0funky/agent-sprite-forge",
-      "stars": "8,531 stars this week"
+      "name": "Panniantong/Agent-Reach",
+      "stars": "8,655 stars this week"
     },
     {
       "rank": 4,
-      "name": "Panniantong/Agent-Reach",
-      "stars": "8,475 stars this week"
+      "name": "Thysrael/Horizon",
+      "stars": "7,767 stars this week"
     },
     {
       "rank": 5,
-      "name": "Thysrael/Horizon",
-      "stars": "8,402 stars this week"
+      "name": "kalil0321/reverse-api-engineer",
+      "stars": "7,012 stars this week"
     },
     {
       "rank": 6,
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": "8,164 stars this week"
+      "stars": "6,816 stars this week"
     },
     {
       "rank": 7,
-      "name": "kalil0321/reverse-api-engineer",
-      "stars": "7,424 stars this week"
+      "name": "opendatalab/MinerU",
+      "stars": "5,320 stars this week"
     },
     {
       "rank": 8,
-      "name": "opendatalab/MinerU",
-      "stars": "4,706 stars this week"
+      "name": "shinyobjectz/raea",
+      "stars": "3,557 stars this week"
     },
     {
       "rank": 9,
-      "name": "Leonxlnx/cinetic",
-      "stars": "4,689 stars this week"
+      "name": "sergebulaev/linkedin-skills",
+      "stars": "3,072 stars this week"
     },
     {
       "rank": 10,
-      "name": "sergebulaev/linkedin-skills",
-      "stars": "2,947 stars this week"
+      "name": "anhao/ai-pose-gallery-zh",
+      "stars": "2,851 stars this week"
     },
     {
       "rank": 11,
-      "name": "anhao/ai-pose-gallery-zh",
-      "stars": "2,643 stars this week"
+      "name": "OpenBMB/VoxCPM",
+      "stars": "2,621 stars this week"
     },
     {
       "rank": 12,
-      "name": "shinyobjectz/raea",
-      "stars": "2,488 stars this week"
+      "name": "bytedance/deer-flow",
+      "stars": "1,784 stars this week"
     },
     {
       "rank": 13,
-      "name": "google/or-tools",
-      "stars": "2,299 stars this week"
+      "name": "NVIDIA/warp",
+      "stars": "1,550 stars this week"
     },
     {
       "rank": 14,
       "name": "Gamer92000/echo-dot-assist",
-      "stars": "1,532 stars this week"
+      "stars": "1,356 stars this week"
     }
   ],
   "monthly": [
     {
       "rank": 1,
       "name": "stablyai/orca",
-      "stars": "82,420 stars this month"
+      "stars": "81,861 stars this month"
     },
     {
       "rank": 2,
       "name": "ccch1mneyyy/dsh-Go",
-      "stars": "54,433 stars this month"
+      "stars": "54,919 stars this month"
     },
     {
       "rank": 3,
       "name": "BaaRai/ARTEX",
-      "stars": "34,539 stars this month"
+      "stars": "34,058 stars this month"
     },
     {
       "rank": 4,
       "name": "BitterSecurity/Decepticon",
-      "stars": "26,025 stars this month"
+      "stars": "26,819 stars this month"
     },
     {
       "rank": 5,
       "name": "VoltAgent/awesome-design-md",
-      "stars": "20,367 stars this month"
+      "stars": "20,557 stars this month"
     },
     {
       "rank": 6,
       "name": "Leonxlnx/cinetic",
-      "stars": "15,206 stars this month"
+      "stars": "15,627 stars this month"
     },
     {
       "rank": 7,
       "name": "thesysdev/openui",
-      "stars": "13,544 stars this month"
+      "stars": "13,793 stars this month"
     },
     {
       "rank": 8,
       "name": "cursor/plugins",
-      "stars": "13,327 stars this month"
+      "stars": "13,642 stars this month"
     },
     {
       "rank": 9,
       "name": "kalil0321/reverse-api-engineer",
-      "stars": "12,054 stars this month"
+      "stars": "13,093 stars this month"
     },
     {
       "rank": 10,
       "name": "mksglu/context-mode",
-      "stars": "11,107 stars this month"
+      "stars": "11,168 stars this month"
     },
     {
       "rank": 11,
-      "name": "Thysrael/Horizon",
-      "stars": "9,553 stars this month"
+      "name": "0x0funky/agent-sprite-forge",
+      "stars": "10,223 stars this month"
     },
     {
       "rank": 12,
-      "name": "0x0funky/agent-sprite-forge",
-      "stars": "9,413 stars this month"
+      "name": "Thysrael/Horizon",
+      "stars": "9,857 stars this month"
     },
     {
       "rank": 13,
       "name": "langbot-app/LangBot",
-      "stars": "9,119 stars this month"
+      "stars": "9,245 stars this month"
     },
     {
       "rank": 14,
       "name": "jesdga95/basalt",
-      "stars": "8,937 stars this month"
+      "stars": "9,088 stars this month"
     },
     {
       "rank": 15,
       "name": "google-gemini/demolab",
-      "stars": "8,854 stars this month"
+      "stars": "8,586 stars this month"
     },
     {
       "rank": 16,
       "name": "shanraisshan/claude-code-best-practice",
-      "stars": "8,042 stars this month"
+      "stars": "8,161 stars this month"
     },
     {
       "rank": 17,
       "name": "MengTo/Skills",
-      "stars": "6,148 stars this month"
+      "stars": "6,186 stars this month"
     },
     {
       "rank": 18,
       "name": "unslothai/unsloth",
-      "stars": "5,869 stars this month"
+      "stars": "6,034 stars this month"
     },
     {
       "rank": 19,
       "name": "sickn33/agentic-awesome-skills",
-      "stars": "5,710 stars this month"
+      "stars": "5,753 stars this month"
     },
     {
       "rank": 20,
-      "name": "openai/plugins",
-      "stars": "5,392 stars this month"
+      "name": "fastrepl/anarlog",
+      "stars": "5,578 stars this month"
     },
     {
       "rank": 21,
-      "name": "google-gemini/gemini-skills",
-      "stars": "3,932 stars this month"
+      "name": "openai/plugins",
+      "stars": "5,453 stars this month"
     },
     {
       "rank": 22,
-      "name": "artemnovitckii/claude-animation-skills",
-      "stars": "3,224 stars this month"
+      "name": "google-gemini/gemini-skills",
+      "stars": "3,993 stars this month"
     },
     {
       "rank": 23,
-      "name": "Wan-Video/Wan2.2",
-      "stars": "2,760 stars this month"
+      "name": "artemnovitckii/claude-animation-skills",
+      "stars": "3,323 stars this month"
     },
     {
       "rank": 24,
+      "name": "Wan-Video/Wan2.2",
+      "stars": "2,867 stars this month"
+    },
+    {
+      "rank": 25,
       "name": "wondelai/skills",
-      "stars": "2,060 stars this month"
+      "stars": "2,209 stars this month"
     }
   ]
 }
